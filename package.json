@@ -1,0 +1,10 @@
+{
+  "name": "dark-fantasy-chocolate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dark Fantasy Chocolate scroll-driven frame animation and product showcase.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}

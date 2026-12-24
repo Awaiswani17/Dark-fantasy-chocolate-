@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dark Fantasy Chocolate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#2E6F40',
+        'on-success': '#FFFFFF',
+        'light-primary': '#6F3302',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8C4A19',
+        'light-on-primary-container': '#FFC9A8',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#004A62',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006382',
+        'light-on-tertiary-container': '#9ADDFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#211A16',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#E6D7D0',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1EA',
+        'light-surface-container': '#FAEBE4',
+        'light-surface-container-high': '#F4E5DE',
+        'light-surface-container-highest': '#EEE0D8',
+        'light-on-surface': '#211A16',
+        'light-surface-variant': '#F6DED1',
+        'light-on-surface-variant': '#53433A',
+        'light-outline': '#867369',
+        'light-outline-variant': '#D9C2B6',
+        'light-inverse-surface': '#372F2A',
+        'light-inverse-on-surface': '#FDEEE7',
+        'light-inverse-primary': '#FFB689',
+        'dark-primary': '#FFB689',
+        'dark-on-primary': '#512300',
+        'dark-primary-container': '#8C4A19',
+        'dark-on-primary-container': '#FFC9A8',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#89D0F3',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#006382',
+        'dark-on-tertiary-container': '#9ADDFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#19120E',
+        'dark-on-background': '#EEE0D8',
+        'dark-surface': '#19120E',
+        'dark-surface-dim': '#19120E',
+        'dark-surface-bright': '#403733',
+        'dark-surface-container-lowest': '#130D09',
+        'dark-surface-container-low': '#211A16',
+        'dark-surface-container': '#251E1A',
+        'dark-surface-container-high': '#302824',
+        'dark-surface-container-highest': '#3C332E',
+        'dark-on-surface': '#EEE0D8',
+        'dark-surface-variant': '#53433A',
+        'dark-on-surface-variant': '#D9C2B6',
+        'dark-outline': '#A18D82',
+        'dark-outline-variant': '#53433A',
+        'dark-inverse-surface': '#EEE0D8',
+        'dark-inverse-on-surface': '#372F2A',
+        'dark-inverse-primary': '#904D1C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Preloader Curtain -->
+  <div id="preloader" class="preloader" aria-live="polite">
+    <div class="preloader-inner">
+      <div class="preloader-emblem" aria-hidden="true"></div>
+      <p class="preloader-brand">Dark Fantasy</p>
+      <p class="preloader-sub">Preparing molten chocolate frames</p>
+      <div class="preloader-track">
+        <div id="preloader-bar" class="preloader-bar"></div>
+      </div>
+      <span id="preloader-percent" class="preloader-percent">0%</span>
+    </div>
+  </div>
+
+  <header id="site-header" class="site-header">
+    <a href="#swirl-stage" class="brand-lockup">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-name">Dark Fantasy</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#swirl-stage" class="nav-link is-active">The Swirl</a>
+      <a href="#ingredients" class="nav-link">Ingredients</a>
+      <a href="#lineup" class="nav-link">Bottle Lineup</a>
+      <a href="#bundle" class="nav-link">Build a Box</a>
+      <a href="#rituals" class="nav-link">Serving Rituals</a>
+    </nav>
+
+    <div class="header-actions">
+      <button id="autoplay-btn" class="header-cta" type="button">
+        <span class="cta-icon" aria-hidden="true">▶</span>
+        <span>Auto-Play Swirl</span>
+      </button>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <a href="#swirl-stage" class="nav-link is-active">The Swirl</a>
+      <a href="#ingredients" class="nav-link">Ingredients</a>
+      <a href="#lineup" class="nav-link">Bottle Lineup</a>
+      <a href="#bundle" class="nav-link">Build a Box</a>
+      <a href="#rituals" class="nav-link">Serving Rituals</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Scroll-Driven Animation Stage -->
+    <section id="swirl-stage" class="scroll-stage" aria-label="Chocolate swirl scroll animation">
+      <div class="sticky-viewport">
+        <canvas id="swirl-canvas" aria-label="Animated chocolate liquid swirling around Dark Fantasy Rose Chocolate Milkshake bottle"></canvas>
+        <div class="stage-vignette" aria-hidden="true"></div>
+
+        <!-- Beat 1: Opening -->
+        <div class="story-beat beat-intro" data-start="0" data-end="0.2">
+          <p class="eyebrow">Signature Reserve</p>
+          <h1 class="hero-title">
+            Dark Fantasy<br />
+            <em>Chocolate</em>
+          </h1>
+          <p class="hero-subtitle">
+            Scroll down to sculpt the molten Belgian chocolate swirl and reveal the chilled Rose Chocolate Milkshake.
+          </p>
+          <div class="scroll-cue" aria-hidden="true">
+            <span class="scroll-cue-line"></span>
+            <span class="scroll-cue-text">Scroll to pour</span>
+          </div>
+        </div>
+
+        <!-- Beat 2: The Swirl -->
+        <div class="story-beat beat-left" data-start="0.22" data-end="0.46">
+          <span class="beat-index">01 / The Confluence</span>
+          <h2 class="beat-title">Liquid Belgian Silk</h2>
+          <p class="beat-copy">
+            Two ribbons of tempered dark chocolate spiral inward, building momentum into a weightless obsidian tide.
+          </p>
+        </div>
+
+        <!-- Beat 3: The Crown -->
+        <div class="story-beat beat-right" data-start="0.49" data-end="0.73">
+          <span class="beat-index">02 / The Crown</span>
+          <h2 class="beat-title">Fragrant Rose Infused</h2>
+          <p class="beat-copy">
+            Delicate Damascus rose essence meets deep roasted cocoa as a sculpted crown erupts at the center.
+          </p>
+        </div>
+
+        <!-- Beat 4: Bottle Reveal -->
+        <div class="story-beat beat-reveal" data-start="0.75" data-end="1.05">
+          <div class="reveal-card">
+            <div class="reveal-meta">
+              <span class="eyebrow">The Reveal</span>
+              <h2 class="reveal-title">Rose Chocolate Milkshake</h2>
+              <p class="reveal-desc">With Belgian Chocolate &amp; Fragrant Rose</p>
+            </div>
+            <div class="reveal-pills">
+              <span class="pill">Belgian Cocoa</span>
+              <span class="pill">Fragrant Rose</span>
+              <span class="pill">Chilled Velvet</span>
+            </div>
+            <div class="reveal-actions">
+              <button id="replay-btn" class="btn-primary" type="button">Replay Swirl</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Scrub HUD -->
+        <aside class="scrub-hud" aria-label="Animation progress">
+          <div class="hud-top">
+            <span class="hud-label">Frame</span>
+            <span id="hud-frame" class="hud-value">01 / 19</span>
+          </div>
+          <input
+            id="scrub-slider"
+            class="hud-slider"
+            type="range"
+            min="0"
+            max="1000"
+            value="0"
+            aria-label="Scrub chocolate swirl animation"
+          />
+          <div class="hud-bottom">
+            <span id="hud-percent">0%</span>
+            <button id="blend-toggle" class="hud-toggle" type="button" title="Toggle smooth frame cross-blending">
+              Silk Blend: ON
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Imported Dark Fantasy Home Sections (without Navbar & Hero) -->
+    <div class="df-catalog-sections bg-light-surface text-light-on-surface font-body antialiased flex flex-col">
+      <section id="ingredients" class="max-w-7xl mx-auto w-full px-gutter-lg py-section-lg flex flex-col gap-gutter-xl">
+        <div class="flex items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-sm text-light-primary uppercase tracking-wider">Craft &amp; Provenance</span>
+            <h2 class="font-headline text-display-md text-light-on-surface text-balance">Inside Every 180 ml Bottle</h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+            Blended in small chilled batches for a thick, dessert-grade pour—never watery, never artificial.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">water_drop</span>
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Belgian Dark Cocoa</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Slow-conched European cocoa mass folded into farm-fresh toned milk for a silky, café-style finish.
+              </p>
+            </div>
+            <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-body text-label-sm text-light-on-surface-variant">Cocoa Solids</span>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums">Rich 4.8%</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">eco</span>
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Roasted Hazelnut Paste</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Whole Turkish hazelnuts fire-roasted and stone-ground into a smooth praline paste for warm nutty depth.
+              </p>
+            </div>
+            <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-body text-label-sm text-light-on-surface-variant">Roast Profile</span>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums">Medium Amber</span>
+            </div>
+          </article>
+
+          <div class="col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+            <img src="./assets/ingredients-hazelnuts.jpg" alt="Roasted hazelnuts and Belgian chocolate squares on warm ivory stone" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-light-on-surface">Nutrition per 180 ml</span>
+                <span class="font-body text-label-sm text-success font-semibold">Zero Preservatives</span>
+              </div>
+              <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <div>
+                  <span class="block font-body text-label-sm text-light-on-surface-variant">Energy</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums">142 kcal</span>
+                </div>
+                <div>
+                  <span class="block font-body text-label-sm text-light-on-surface-variant">Protein</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums">5.4 g</span>
+                </div>
+                <div>
+                  <span class="block font-body text-label-sm text-light-on-surface-variant">Calcium</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums">180 mg</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full Dark Fantasy Bottle Lineup -->
+      <section id="lineup" class="bg-light-surface-container-low border-y border-light-outline-variant py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm text-light-primary uppercase tracking-wider">Chilled Collection</span>
+              <h2 class="font-headline text-display-md text-light-on-surface">The Dark Fantasy Bottle Lineup</h2>
+            </div>
+
+            <!-- Interactive Flavor Filter Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter bottle lineup">
+              <button type="button" data-filter="all" aria-pressed="true" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" class="lineup-filter-chip inline-flex items-center px-4 py-2 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-body text-label-sm transition-colors duration-state-change cursor-pointer">
+                <span data-design-text-token="label-sm">All Flavors (4)</span>
+              </button>
+              <button type="button" data-filter="nut" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="lineup-filter-chip inline-flex items-center px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-sm hover:bg-light-surface-container transition-colors duration-state-change cursor-pointer">
+                <span data-design-text-token="label-sm">Nut &amp; Praline</span>
+              </button>
+              <button type="button" data-filter="cocoa" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="lineup-filter-chip inline-flex items-center px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-sm hover:bg-light-surface-container transition-colors duration-state-change cursor-pointer">
+                <span data-design-text-token="label-sm">Pure Cocoa</span>
+              </button>
+              <button type="button" data-filter="coffee" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="lineup-filter-chip inline-flex items-center px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-sm hover:bg-light-surface-container transition-colors duration-state-change cursor-pointer">
+                <span data-design-text-token="label-sm">Coffee &amp; Caramel</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="lineup-grid" class="grid grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Card 1: Hazelnut Chocolate Milkshake -->
+            <article data-category="nut" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lineup-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative rounded overflow-hidden bg-light-inverse-surface">
+                  <img src="./assets/hazelnut-chocolate.jpg" alt="Dark Fantasy Hazelnut Chocolate Milkshake 180 ml bottle" class="w-full h-56 object-cover object-center">
+                  <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-light-surface-container-lowest text-light-primary font-body text-label-sm border border-light-outline-variant">
+                    Signature
+                  </span>
+                </div>
+                <header class="flex items-start justify-between gap-2">
+                  <div>
+                    <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Hazelnut Chocolate</h3>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">180 ml · Cocoa &amp; Hazelnut</p>
+                  </div>
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">₹45</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Velvety Belgian chocolate milkshake layered with roasted Turkish hazelnut praline.
+                </p>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant">
+                <button type="button" data-add-name="Hazelnut Chocolate (180 ml)" data-add-price="45" class="quick-add-btn w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Add Bottle</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 2: Belgian Dark Chocolate -->
+            <article data-category="cocoa" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lineup-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="rounded overflow-hidden bg-light-surface-container">
+                  <img src="./assets/belgian-dark.jpg" alt="Dark Fantasy Belgian Dark Chocolate 180 ml bottle" class="w-full h-56 object-cover object-center">
+                </div>
+                <header class="flex items-start justify-between gap-2">
+                  <div>
+                    <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Belgian Dark</h3>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">180 ml · 70% Cocoa Intensity</p>
+                  </div>
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">₹45</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Deep, bittersweet dark chocolate pour for purists who love bold cocoa richness.
+                </p>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant">
+                <button type="button" data-add-name="Belgian Dark (180 ml)" data-add-price="45" class="quick-add-btn w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Add Bottle</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 3: Choco Fudge & Espresso -->
+            <article data-category="coffee" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lineup-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="rounded overflow-hidden bg-light-surface-container">
+                  <img src="./assets/choco-espresso.png" alt="Dark Fantasy Choco Fudge Espresso 180 ml bottle" class="w-full h-56 object-cover object-center">
+                </div>
+                <header class="flex items-start justify-between gap-2">
+                  <div>
+                    <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Choco Espresso</h3>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">180 ml · Arabica &amp; Fudge</p>
+                  </div>
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">₹50</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Slow-brewed Arabica espresso swirled into thick dark chocolate fudge milk.
+                </p>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant">
+                <button type="button" data-add-name="Choco Espresso (180 ml)" data-add-price="50" class="quick-add-btn w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Add Bottle</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 4: Salted Caramel Cocoa -->
+            <article data-category="coffee" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lineup-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="rounded overflow-hidden bg-light-surface-container">
+                  <img src="./assets/salted-caramel.jpg" alt="Dark Fantasy Salted Caramel Cocoa 180 ml bottle" class="w-full h-56 object-cover object-center">
+                </div>
+                <header class="flex items-start justify-between gap-2">
+                  <div>
+                    <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Salted Caramel</h3>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">180 ml · Sea Salt &amp; Cocoa</p>
+                  </div>
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">₹50</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Buttery burnt-sugar caramel balanced with flaky sea salt and milk chocolate.
+                </p>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant">
+                <button type="button" data-add-name="Salted Caramel (180 ml)" data-add-price="50" class="quick-add-btn w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Add Bottle</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Custom Tasting Box Builder -->
+      <section id="bundle" class="max-w-7xl mx-auto w-full px-gutter-lg py-section-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-sm text-light-primary uppercase tracking-wider">Mix &amp; Match</span>
+          <h2 class="font-headline text-display-md text-light-on-surface">Build Your Chilled Tasting Box</h2>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-xl items-start">
+          <div class="col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+              <span class="font-title text-title-md text-light-on-surface">1. Choose Box Capacity</span>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" data-box-cap="4" data-box-price="170" class="box-cap-btn px-4 py-2 rounded bg-light-primary text-light-on-primary font-body text-label-sm cursor-pointer">
+                  4-Bottle Box (₹170)
+                </button>
+                <button type="button" data-box-cap="6" data-box-price="240" class="box-cap-btn px-4 py-2 rounded bg-light-surface text-light-on-surface border border-light-outline-variant font-body text-label-sm cursor-pointer">
+                  6-Bottle Box (₹240)
+                </button>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <span class="font-title text-title-md text-light-on-surface">2. Pick Your Flavors</span>
+
+              <div class="flex items-center justify-between py-3 border-b border-light-outline-variant">
+                <div>
+                  <p class="font-title text-title-md text-light-on-surface">Hazelnut Chocolate Milkshake</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Belgian chocolate &amp; roasted hazelnut</p>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <button type="button" data-flavor="Hazelnut Chocolate" data-delta="-1" class="box-qty-btn w-9 h-9 rounded border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-low cursor-pointer" aria-label="Remove Hazelnut Chocolate">-</button>
+                  <span class="w-6 text-center font-mono text-mono-md tabular-nums" data-qty-display="Hazelnut Chocolate">2</span>
+                  <button type="button" data-flavor="Hazelnut Chocolate" data-delta="1" class="box-qty-btn w-9 h-9 rounded border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-low cursor-pointer" aria-label="Add Hazelnut Chocolate">+</button>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between py-3 border-b border-light-outline-variant">
+                <div>
+                  <p class="font-title text-title-md text-light-on-surface">Belgian Dark Chocolate</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant">70% dark cocoa intensity</p>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <button type="button" data-flavor="Belgian Dark" data-delta="-1" class="box-qty-btn w-9 h-9 rounded border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-low cursor-pointer" aria-label="Remove Belgian Dark">-</button>
+                  <span class="w-6 text-center font-mono text-mono-md tabular-nums" data-qty-display="Belgian Dark">1</span>
+                  <button type="button" data-flavor="Belgian Dark" data-delta="1" class="box-qty-btn w-9 h-9 rounded border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-low cursor-pointer" aria-label="Add Belgian Dark">+</button>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between py-3 border-b border-light-outline-variant">
+                <div>
+                  <p class="font-title text-title-md text-light-on-surface">Choco Fudge &amp; Espresso</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Cold-brewed Arabica &amp; fudge</p>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <button type="button" data-flavor="Choco Espresso" data-delta="-1" class="box-qty-btn w-9 h-9 rounded border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-low cursor-pointer" aria-label="Remove Choco Espresso">-</button>
+                  <span class="w-6 text-center font-mono text-mono-md tabular-nums" data-qty-display="Choco Espresso">1</span>
+                  <button type="button" data-flavor="Choco Espresso" data-delta="1" class="box-qty-btn w-9 h-9 rounded border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-low cursor-pointer" aria-label="Add Choco Espresso">+</button>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between py-3">
+                <div>
+                  <p class="font-title text-title-md text-light-on-surface">Salted Caramel Cocoa</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Sea salt &amp; burnt caramel</p>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <button type="button" data-flavor="Salted Caramel" data-delta="-1" class="box-qty-btn w-9 h-9 rounded border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-low cursor-pointer" aria-label="Remove Salted Caramel">-</button>
+                  <span class="w-6 text-center font-mono text-mono-md tabular-nums" data-qty-display="Salted Caramel">0</span>
+                  <button type="button" data-flavor="Salted Caramel" data-delta="1" class="box-qty-btn w-9 h-9 rounded border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-low cursor-pointer" aria-label="Add Salted Caramel">+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between">
+              <h3 class="font-headline text-headline-md text-light-on-surface">Your Tasting Box</h3>
+              <span id="box-progress-label" class="font-mono text-mono-md text-light-primary tabular-nums">4 / 4 bottles</span>
+            </div>
+
+            <div id="box-chips-list" class="flex flex-wrap gap-gutter-sm">
+              <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-sm">
+                Hazelnut Chocolate × 2
+              </span>
+              <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-sm">
+                Belgian Dark × 1
+              </span>
+              <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-sm">
+                Choco Espresso × 1
+              </span>
+            </div>
+
+            <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-body text-body-md text-light-on-surface-variant">Bundle Total</span>
+              <span id="box-total-price" class="font-mono text-headline-md text-light-on-surface tabular-nums">₹170</span>
+            </div>
+
+            <button id="add-custom-box-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-lg">Add Custom Box to Bag</span>
+            </button>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Chilled Serving Rituals -->
+      <section id="rituals" class="bg-light-surface-container-low border-t border-light-outline-variant py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-6 rounded-md overflow-hidden border border-light-outline-variant">
+            <img src="./assets/ritual-iced-mocha.jpg" alt="Hazelnut chocolate milkshake poured over crystal ice cubes in a fluted glass" class="w-full h-80 object-cover">
+          </div>
+          <div class="col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm text-light-primary uppercase tracking-wider">Serving Rituals</span>
+              <h2 class="font-headline text-display-md text-light-on-surface">Café-Style Pours in Two Minutes</h2>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm" role="tablist" aria-label="Serving rituals">
+              <button type="button" role="tab" aria-selected="true" data-ritual="iced" class="ritual-tab px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm cursor-pointer">Iced Mocha Pour</button>
+              <button type="button" role="tab" aria-selected="false" data-ritual="affogato" class="ritual-tab px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-sm cursor-pointer">Affogato Float</button>
+              <button type="button" role="tab" aria-selected="false" data-ritual="chilled" class="ritual-tab px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-sm cursor-pointer">Straight Chilled</button>
+            </div>
+
+            <div id="ritual-panel" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 id="ritual-title" class="font-headline text-headline-md text-light-on-surface">Iced Hazelnut Mocha</h3>
+              <p id="ritual-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Shake the chilled Hazelnut Chocolate bottle for 10 seconds, pour over a tall glass of crystal ice, and top with a single shot of warm espresso.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews & Quick-Commerce Availability -->
+      <section class="max-w-7xl mx-auto w-full px-gutter-lg py-section-lg flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <p class="font-body text-body-md text-light-on-surface text-pretty">“Tastes like a real roasted hazelnut praline shake from a patisserie—thick without being overly sweet.”</p>
+            <span class="font-body text-label-sm text-light-on-surface-variant">Ananya M. · Bengaluru · Verified 6-Pack</span>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <p class="font-body text-body-md text-light-on-surface text-pretty">“Keeping four bottles in the fridge has completely replaced my 4 PM café iced mocha order.”</p>
+            <span class="font-body text-label-sm text-light-on-surface-variant">Rohan K. · Mumbai · Verified Box</span>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <p class="font-body text-body-md text-light-on-surface text-pretty">“The Belgian dark cocoa notes come through cleanly, and the hazelnut finish lingers nicely.”</p>
+            <span class="font-body text-label-sm text-light-on-surface-variant">Meera S. · Delhi · Verified 4-Pack</span>
+          </article>
+        </div>
+
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-1">
+            <h3 class="font-headline text-headline-md text-light-on-surface">Chilled Delivery in 10 Minutes</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Available across Blinkit, Zepto, Swiggy Instamart, and BigBasket.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <input type="text" maxlength="6" placeholder="Enter PIN code" aria-label="Enter PIN code" class="w-40 px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-md text-light-on-surface">
+            <button type="button" id="check-pin-btn" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+              Check Stores
+            </button>
+          </div>
+        </div>
+      </section>
+    <!-- Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-section-sm">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-5 flex flex-col gap-gutter-sm">
+          <span class="font-headline text-headline-md">Sunfeast Dark Fantasy</span>
+          <p class="font-body text-body-md text-light-outline-variant max-w-sm">
+            Chilled Belgian chocolate &amp; roasted hazelnut milkshakes crafted for café-grade indulgence at home.
+          </p>
+        </div>
+        <div class="col-span-2 flex flex-col gap-gutter-sm">
+          <span class="font-body text-label-sm uppercase tracking-wider text-light-outline-variant">Lineup</span>
+          <a href="#lineup" class="font-body text-body-md hover:underline">Hazelnut Chocolate</a>
+          <a href="#lineup" class="font-body text-body-md hover:underline">Belgian Dark</a>
+          <a href="#lineup" class="font-body text-body-md hover:underline">Choco Espresso</a>
+          <a href="#lineup" class="font-body text-body-md hover:underline">Salted Caramel</a>
+        </div>
+        <div class="col-span-2 flex flex-col gap-gutter-sm">
+          <span class="font-body text-label-sm uppercase tracking-wider text-light-outline-variant">Craft</span>
+          <a href="#ingredients" class="font-body text-body-md hover:underline">Ingredients</a>
+          <a href="#ingredients" class="font-body text-body-md hover:underline">Nutrition Facts</a>
+          <a href="#rituals" class="font-body text-body-md hover:underline">Serving Rituals</a>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <span class="font-body text-label-sm uppercase tracking-wider text-light-outline-variant">Availability</span>
+          <span class="font-body text-body-md text-light-outline-variant">180 ml Chilled PET Bottles</span>
+          <span class="font-body text-body-md text-light-outline-variant">care@darkfantasychilled.in</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Slide-Over Tasting Bag Drawer -->
+    <div id="bag-drawer" hidden class="fixed inset-0 z-50 flex justify-end bg-light-on-surface/40">
+      <div class="w-96 max-w-full bg-light-surface-container-lowest h-full border-l border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant">
+            <h2 class="font-headline text-headline-md text-light-on-surface">Tasting Bag</h2>
+            <button id="close-bag-btn" type="button" aria-label="Close bag" class="w-9 h-9 rounded border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-low cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+            </button>
+          </div>
+          <div id="bag-items-list" class="flex flex-col gap-gutter-md">
+            <p class="font-body text-body-md text-light-on-surface-variant">Your tasting bag is empty. Add a hazelnut pack or build a custom box.</p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span class="font-title text-title-md text-light-on-surface">Subtotal</span>
+            <span id="bag-subtotal" class="font-mono text-headline-md text-light-primary tabular-nums">₹0</span>
+          </div>
+          <button type="button" id="checkout-btn" class="w-full px-6 py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container cursor-pointer">
+            Proceed to Chilled Checkout
+          </button>
+        </div>
+      </div>
+    </div>
+
+    </div>
+  </main>
+
+  <script src="./app.js"></script>
+  <script>
+    (function () {
+      const bag = [];
+      let selectedHeroPack = { label: 'Pack of 6 (Hazelnut)', price: 240 };
+      let boxCapacity = 4;
+      let boxPrice = 170;
+      const boxState = {
+        'Hazelnut Chocolate': 2,
+        'Belgian Dark': 1,
+        'Choco Espresso': 1,
+        'Salted Caramel': 0
+      };
+
+      const bagCountText = document.getElementById('bag-count-text');
+      const bagDrawer = document.getElementById('bag-drawer');
+      const bagItemsList = document.getElementById('bag-items-list');
+      const bagSubtotal = document.getElementById('bag-subtotal');
+
+      function renderBag() {
+        const totalItems = bag.reduce((sum, item) => sum + item.qty, 0);
+        const totalCost = bag.reduce((sum, item) => sum + item.price * item.qty, 0);
+        if (bagCountText) bagCountText.textContent = String(totalItems);
+        bagSubtotal.textContent = '₹' + totalCost;
+
+        if (bag.length === 0) {
+          bagItemsList.innerHTML = '<p class="font-body text-body-md text-light-on-surface-variant">Your tasting bag is empty. Add a hazelnut pack or build a custom box.</p>';
+          return;
+        }
+        bagItemsList.innerHTML = bag.map((item, idx) => `
+          <div class="flex items-center justify-between gap-3 py-2 border-b border-light-outline-variant">
+            <div>
+              <p class="font-title text-title-md text-light-on-surface">${item.name}</p>
+              <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">Qty ${item.qty} · ₹${item.price * item.qty}</p>
+            </div>
+            <button type="button" data-remove-idx="${idx}" class="text-label-sm text-light-primary hover:underline cursor-pointer">Remove</button>
+          </div>
+        `).join('');
+
+        bagItemsList.querySelectorAll('[data-remove-idx]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            bag.splice(Number(btn.dataset.removeIdx), 1);
+            renderBag();
+          });
+        });
+      }
+
+      function addToBag(name, price) {
+        const existing = bag.find(i => i.name === name);
+        if (existing) existing.qty += 1;
+        else bag.push({ name, price, qty: 1 });
+        renderBag();
+      }
+
+      document.querySelectorAll('.hero-pack-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.hero-pack-btn').forEach(b => {
+            b.className = 'hero-pack-btn px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-label-sm hover:border-light-primary transition-colors duration-state-change cursor-pointer text-left';
+          });
+          btn.className = 'hero-pack-btn px-3 py-2.5 rounded border-2 border-light-primary bg-light-surface-container-low text-light-primary font-body text-label-sm transition-colors duration-state-change cursor-pointer text-left';
+          selectedHeroPack = { label: btn.dataset.label, price: Number(btn.dataset.price) };
+          document.getElementById('hero-selected-price').textContent = '₹' + selectedHeroPack.price + ' · ' + selectedHeroPack.label;
+        });
+      });
+
+      document.getElementById('hero-add-btn')?.addEventListener('click', () => {
+        addToBag(selectedHeroPack.label, selectedHeroPack.price);
+        bagDrawer.hidden = false;
+      });
+
+      document.querySelectorAll('.quick-add-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          addToBag(btn.dataset.addName, Number(btn.dataset.addPrice));
+          bagDrawer.hidden = false;
+        });
+      });
+
+      document.querySelectorAll('.lineup-filter-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          const filter = chip.dataset.filter;
+          document.querySelectorAll('.lineup-filter-chip').forEach(c => {
+            c.setAttribute('aria-pressed', 'false');
+            c.className = 'lineup-filter-chip inline-flex items-center px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-sm hover:bg-light-surface-container transition-colors duration-state-change cursor-pointer';
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.className = 'lineup-filter-chip inline-flex items-center px-4 py-2 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-body text-label-sm transition-colors duration-state-change cursor-pointer';
+
+          document.querySelectorAll('.lineup-card').forEach(card => {
+            card.hidden = !(filter === 'all' || card.dataset.category === filter);
+          });
+        });
+      });
+
+      function renderBox() {
+        const total = Object.values(boxState).reduce((a, b) => a + b, 0);
+        document.getElementById('box-progress-label').textContent = total + ' / ' + boxCapacity + ' bottles';
+        document.getElementById('box-total-price').textContent = '₹' + boxPrice;
+        Object.keys(boxState).forEach(k => {
+          const el = document.querySelector(`[data-qty-display="${k}"]`);
+          if (el) el.textContent = String(boxState[k]);
+        });
+        const chipsHtml = Object.entries(boxState)
+          .filter(([, count]) => count > 0)
+          .map(([flavor, count]) => `<span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-sm">${flavor} × ${count}</span>`)
+          .join('');
+        document.getElementById('box-chips-list').innerHTML = chipsHtml || '<span class="font-body text-body-md text-light-on-surface-variant">Select bottles on the left.</span>';
+      }
+
+      document.querySelectorAll('.box-cap-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.box-cap-btn').forEach(b => {
+            b.className = 'box-cap-btn px-4 py-2 rounded bg-light-surface text-light-on-surface border border-light-outline-variant font-body text-label-sm cursor-pointer';
+          });
+          btn.className = 'box-cap-btn px-4 py-2 rounded bg-light-primary text-light-on-primary font-body text-label-sm cursor-pointer';
+          boxCapacity = Number(btn.dataset.boxCap);
+          boxPrice = Number(btn.dataset.boxPrice);
+          renderBox();
+        });
+      });
+
+      document.querySelectorAll('.box-qty-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const flavor = btn.dataset.flavor;
+          const delta = Number(btn.dataset.delta);
+          const total = Object.values(boxState).reduce((a, b) => a + b, 0);
+          if (delta > 0 && total >= boxCapacity) return;
+          if (delta < 0 && boxState[flavor] <= 0) return;
+          boxState[flavor] += delta;
+          renderBox();
+        });
+      });
+
+      document.getElementById('add-custom-box-btn').addEventListener('click', () => {
+        addToBag(`Custom ${boxCapacity}-Bottle Tasting Box`, boxPrice);
+        bagDrawer.hidden = false;
+      });
+
+      const rituals = {
+        iced: {
+          title: 'Iced Hazelnut Mocha',
+          desc: 'Shake the chilled Hazelnut Chocolate bottle for 10 seconds, pour over a tall glass of crystal ice, and top with a single shot of warm espresso.'
+        },
+        affogato: {
+          title: 'Roasted Hazelnut Affogato',
+          desc: 'Scoop vanilla bean gelato into a chilled coupe and pour half a bottle of Dark Fantasy Hazelnut Chocolate directly over the top.'
+        },
+        chilled: {
+          title: 'Straight from the Chiller (4°C)',
+          desc: 'Chill for 2 hours before opening, shake well to suspend the roasted hazelnut praline, and enjoy straight from the 180 ml bottle.'
+        }
+      };
+
+      document.querySelectorAll('.ritual-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          document.querySelectorAll('.ritual-tab').forEach(t => {
+            t.setAttribute('aria-selected', 'false');
+            t.className = 'ritual-tab px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-sm cursor-pointer';
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.className = 'ritual-tab px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm cursor-pointer';
+          const item = rituals[tab.dataset.ritual];
+          document.getElementById('ritual-title').textContent = item.title;
+          document.getElementById('ritual-desc').textContent = item.desc;
+        });
+      });
+
+      document.getElementById('open-bag-btn')?.addEventListener('click', () => { bagDrawer.hidden = false; });
+      document.getElementById('close-bag-btn')?.addEventListener('click', () => { bagDrawer.hidden = true; });
+    })();
+  </script>
+</body>
+</html>
